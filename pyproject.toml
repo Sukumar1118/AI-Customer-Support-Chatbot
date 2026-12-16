@@ -1,0 +1,22 @@
+[project]
+name = "ai-customer-support-chatbot"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Sukumar Reddy B", email = "sukumar1118@gmail.com" }
+]
+requires-python = ">=3.13"
+dependencies = [
+    "fastapi>=0.168.1",
+    "openai>=3.69.1",
+    "python-dotenv>=1.2.4",
+    "uvicorn[standard]>=0.58.0",
+]
+
+[project.scripts]
+ai-customer-support-chatbot = "ai_customer_support_chatbot:main"
+
+[build-system]
+requires = ["uv_build>=0.13.7,<0.14.0"]
+build-backend = "uv_build"
